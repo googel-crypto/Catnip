@@ -12,7 +12,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install pyinstaller
-      - run: pyinstaller --onefile sunbeamDiagnose.py
+      - run: pyinstaller --onefile sunbeamDiognose.py
       - uses: softprops/action-gh-release@v2
         with:
           files: dist/SunbeamDiognose.exe
